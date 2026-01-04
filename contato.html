@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <link rel="stylesheet" href="src/contato.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+</head>
+
+<body>
+    <div class="luz"></div>
+    <main>
+
+        <div class="inf">
+            <h1>Obrigado por nos contactar, preencha o <span>formulário ao lado</span></h1>
+            <p>Preencha o formulário que nós entraremos em contato assim que podermos...</p>
+
+            <a href="index.html"><button type="button">Voltar</button></a>
+        </div>
+
+        <div class="form">
+
+
+            <form method="post" id="contact-form">
+                <div class="posicao">
+                    <input type="text" name="nome" id="nome" class="user" required>
+                    <label for="nome" class="labuser"><i class="bi bi-person-fill"></i> Nome </label>
+                </div>
+                <div class="posicao">
+                    <input type="number" name="tel" id="tel" class="user" required>
+                    <label for="tel" class="labuser"><i class="bi bi-telephone-fill"></i> Telefone</label>
+                </div>
+                <div class="posicao">
+                    <input type="email" name="email" id="email" class="user" required>
+                    <label for="email" class="labuser"><i class="bi bi-envelope-fill"></i> E-mail</label>
+                </div>
+                <button type="submit" id="submit-button">Enviar mensagem</button>
+            </form>
+        </div>
+    </main>
+</body>
+
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+<script src="src/mensa.js"></script>
+
+
+</html>
