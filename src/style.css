@@ -4,6 +4,7 @@
     box-sizing: border-box;
     color: white;
     font-family: Arial, Helvetica, sans-serif;
+
 }
 
 html {
@@ -19,6 +20,7 @@ html {
 
 body {
     background-color: var(--cor-preto);
+    transition: .5s;
 }
 
 #btn-abrir{
@@ -30,7 +32,7 @@ header {
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    padding: 50px 50px;
+    padding: 50px 30px;
     position: fixed;
     top: 0;
     left: 0;
@@ -53,6 +55,7 @@ nav.menu-mobile {
     backdrop-filter: blur(20px);
     pointer-events: none;
     transition: .5s;
+    z-index: 10;
 }
 
 nav.menu-mobile.abrir{
@@ -95,10 +98,126 @@ header.rolar ul li a {
     color: var(--cor-branco);
 }
 
+/*estilo do trilho*/
+
+header .trilha{
+    width: 85px;
+    height: 40px;
+    background-color: var(--cor-azul);
+    border-radius: 40px;
+    position: relative;
+    cursor: pointer;
+    transition: .1s;
+}
+
+
+
+.trilha .brilho{
+    position: absolute;
+    left: 0;
+    width: 40px;
+    height: 40px;
+    background-color: var(--cor-preto);
+    border-radius: 50%;
+    transform: scale(.9);
+    transition: .5s;
+}
+
+.trilha.togo{
+    background-color: #919191;
+}
+
+body.togo{
+    background-color: white;
+    color: #000000;
+}
+
+
+.sobre-min.togo{
+  background-color: rgb(158, 151, 151);
+
+}
+
+.sobre-min.togo .interface{
+    background-color: white;
+}
+.sobre-min.togo p{
+    color: #000000;
+}
+
+
+body.togo .fundo{
+    display: none;
+}
+
+body.togo header.rolar{
+    background-color: #000000;
+}
+
+body.togo section.hero .interface{
+    background-image: none;
+    background-color: white;
+}
+
+body.togo section.hero .interface p{
+    color: black;
+}
+
+body.togo section.hero .interface h1{
+    color: black;
+}
+
+
+body.togo p{
+    color: rgb(0, 0, 0);
+}
+
+.skills.togo{
+    background-color: white;
+    color: #000000;
+}
+
+.skills.skills.togo .progresso{
+    background-color: #8c8b8bc7;
+}
+
+.skills.togo span{
+    color: #000000;
+}
+
+.skills.togo h1{
+    color: black;
+}
+
+.trilha.togo .brilho{
+    left: 45px;
+}
+
+.projeto.togo section.projeto .interface{
+    background-color: #1752fd;
+}
+
+.projeto.togo h1{
+    color: black;
+}
+
+
+.projeto.togo .interface{
+    background-color: rgb(184, 182, 182);
+}
+
+
+
+
+
+
+
+/*estilo do trilho-fim*/
+
 header.rolar {
     transition: 1s;
     background-color: rgba(0, 0, 255, 0.263);
-    padding: 10px 50px;
+    padding: 10px 30px;
     backdrop-filter: blur(30px);
     box-shadow: 0 0 15px var(--cor-azul);
 }
@@ -163,7 +282,7 @@ section.hero {
     height: 100%;
     width: 100%;
     fill: blur(50px);
-    background: radial-gradient(ellipse at bottom, var(--cor-azul)0%, rgba(0, 0, 0, 0.459) 80%);
+    background-image:  radial-gradient(ellipse at bottom, var(--cor-azul)0%, rgba(0, 0, 0, 0.459) 80%);
     animation: fundo-hero 5s infinite ease-in-out alternate;
     pointer-events: none;
     z-index: 3;
@@ -183,7 +302,6 @@ section.hero {
 
 
 section.hero .interface {
-
     max-width: 1200px;
     margin: 0 auto;
     background-image: url(../imagen/fundo-hero.webp);
@@ -193,7 +311,7 @@ section.hero .interface {
     align-items: center;
     justify-content: center;
     position: relative;
-
+    transition: .5s;
 }
 
 section.hero h1 {
@@ -281,14 +399,17 @@ section.hero .redes button.whatsap i {
 /*estilo do SECTION SOBRE-MIM*/
 
 section.sobre-min {
+    
     padding: 60px 0;
     background-color: rgba(0, 0, 0, 0.459);
+    transition: .5s;
 }
 
 section.sobre-min .interface {
     padding: 50px 20px;
     max-width: 1200px;
     margin: 0 auto;
+    transition: .5s;
 }
 
 section.sobre-min .interface h1 {
