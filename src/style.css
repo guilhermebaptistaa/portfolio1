@@ -133,13 +133,13 @@ body.togo{
 }
 
 
-.sobre-min.togo{
-  background-color: rgb(158, 151, 151);
 
-}
+
+
 
 .sobre-min.togo .interface{
-    background-color: white;
+    background-color: #919191;
+    
 }
 .sobre-min.togo p{
     color: #000000;
@@ -204,6 +204,11 @@ body.togo p{
 
 .projeto.togo .interface{
     background-color: rgb(184, 182, 182);
+  
+}
+
+.projeto.togo .interface p{
+    color: white;
 }
 
 
