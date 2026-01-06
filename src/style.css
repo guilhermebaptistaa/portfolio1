@@ -132,20 +132,17 @@ body.togo{
     color: #000000;
 }
 
-
-
-
-
-
 .sobre-min.togo .interface{
-    background-color: #919191;
+    background-color: white;
     
+}
+
+.sobre-min.togo{
+    background-color: white;
 }
 .sobre-min.togo p{
     color: #000000;
 }
-
-
 body.togo .fundo{
     display: none;
 }
@@ -170,6 +167,10 @@ body.togo section.hero .interface h1{
 
 body.togo p{
     color: rgb(0, 0, 0);
+}
+
+body.togo .proj{
+    border: 3px solid black;
 }
 
 .skills.togo{
@@ -203,18 +204,14 @@ body.togo p{
 
 
 .projeto.togo .interface{
-    background-color: rgb(184, 182, 182);
+    background-color: var(--cor-azul);
+    border-radius: 20px;
   
 }
 
 .projeto.togo .interface p{
     color: white;
 }
-
-
-
-
-
 
 
 /*estilo do trilho-fim*/
