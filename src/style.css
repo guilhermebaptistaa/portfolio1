@@ -291,7 +291,7 @@ section.hero {
     animation: fundo-hero 5s infinite ease-in-out alternate;
     pointer-events: none;
     z-index: 3;
-
+   
 }
 
 @keyframes fundo-hero {
@@ -475,6 +475,7 @@ section.skills {
     padding: 50px 20px;
     max-width: 1200px;
     margin: 0 auto;
+    transition: .5s;
 }
 
 .skills .interface h1 {
@@ -532,6 +533,7 @@ section.projeto .interface {
     padding: 50px 20px;
     max-width: 1200px;
     margin: 0 auto;
+    transition: .5s;
 }
 
 .interface h1 {
